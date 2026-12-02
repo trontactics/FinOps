@@ -6353,7 +6353,7 @@
         "kind": "inline",
         "dataSourceId": "23540be2-ffc9-4b61-8c4c-05e493e682a6"
       },
-      "text": "CostsByMonth\n| where ServiceCategory == 'AI and Machine Learning' or x_ResourceType startswith 'microsoft.cognitiveservices/' or x_ResourceType startswith 'microsoft.machinelearningservices/'",
+      "text": "CostsByMonth\n| where ServiceCategory == 'AI and Machine Learning' or x_ResourceType startswith 'microsoft.cognitiveservices/' or x_ResourceType startswith 'microsoft.machinelearningservices/' or x_SkuServiceFamily == 'AI + Machine Learning'",
       "id": "1ceda759-0360-45fc-9ada-6046d110e824",
       "usedVariables": [
         "CostsByMonth"
@@ -6364,7 +6364,7 @@
         "kind": "inline",
         "dataSourceId": "23540be2-ffc9-4b61-8c4c-05e493e682a6"
       },
-      "text": "CostsByDay\n| where ServiceCategory == 'AI and Machine Learning' or x_ResourceType startswith 'microsoft.cognitiveservices/' or x_ResourceType startswith 'microsoft.machinelearningservices/'",
+      "text": "CostsByDay\n| where ServiceCategory == 'AI and Machine Learning' or x_ResourceType startswith 'microsoft.cognitiveservices/' or x_ResourceType startswith 'microsoft.machinelearningservices/' or x_SkuServiceFamily == 'AI + Machine Learning'",
       "id": "4c4588e2-9f97-4624-bcb9-7de29d6a6e92",
       "usedVariables": [
         "CostsByDay"
